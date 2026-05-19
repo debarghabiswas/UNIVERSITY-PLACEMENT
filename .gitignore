@@ -1,0 +1,75 @@
+## OS / file system
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+## Editors / IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+*~
+
+## Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+## Environment files
+.env
+.env.*
+!.env.example
+
+## Dependencies
+node_modules/
+vendor/
+
+## Build outputs
+dist/
+build/
+out/
+coverage/
+.next/
+.nuxt/
+.svelte-kit/
+tmp/
+temp/
+
+## Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+## Java / Kotlin / Gradle
+.gradle/
+*.class
+
+## .NET
+bin/
+obj/
+
+## Archives / packages
+*.zip
+*.tar
+*.tgz
+*.rar
+*.7z
+
+## Misc
+.cache/
+.parcel-cache/
+.turbo/
